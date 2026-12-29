@@ -97,3 +97,6 @@ details p { margin: 0 0 10px; }
   .extras .phone { width: 240px; margin-inline: auto; }
   .band { padding-block: 44px; }
 }
+
+/* The line at the top of every page until 2.0 is out */
+.soon { margin: 0; padding: 8px 24px; background: #ffd98a; color: #2b2107; text-align: center; font-weight: 600; font-size: 15px; }
