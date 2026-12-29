@@ -1,222 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Calibre View</title>
-
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f4f5f7;
-      color: #1c1c1e;
-    }
-
-    header {
-      padding: 3rem 1.5rem 2rem;
-      text-align: center;
-    }
-    .app-icon {
-      width: 96px;
-      height: 96px;
-      border-radius: 22%;
-      margin-bottom: 1rem;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-    }
-    header h1 {
-      font-size: 2.5rem;
-      margin-bottom: 0.5rem;
-    }
-
-    header p {
-      max-width: 720px;
-      margin: 0 auto;
-      font-size: 1.1rem;
-      color: #555;
-      line-height: 1.6;
-    }
-
-    .slideshow {
-      max-width: 900px;
-      margin: 2rem auto;
-      background: #000;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
-    }
-
-    .slideshow img {
-      width: 100%;
-      display: block;
-    }
-
-    .caption {
-      padding: 0.75rem 1rem;
-      background: #111;
-      color: #ccc;
-      font-size: 0.9rem;
-      text-align: center;
-    }
-
-    .content {
-      max-width: 900px;
-      margin: 2.5rem auto;
-      padding: 0 1.5rem;
-    }
-
-    h2 {
-      margin-top: 2.5rem;
-      margin-bottom: 1rem;
-    }
-
-    ul {
-      padding-left: 1.25rem;
-      line-height: 1.7;
-    }
-
-    li {
-      margin-bottom: 0.75rem;
-    }
-
-    footer {
-      margin: 3rem 0 2rem;
-      text-align: center;
-      color: #777;
-      font-size: 0.9rem;
-    }
-
-    footer a {
-      color: inherit;
-      text-decoration: none;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calibre View: your Calibre library on iPhone and iPad</title>
+  <meta name="description" content="Browse, search and sort your Calibre library on iPhone and iPad, and download books to read in the app you like. Free, with no ads and no tracking.">
+  <link rel="icon" href="images/256x256%20bCalibre%20View.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-  <img
-  src="images/256x256%20bCalibre%20View.png"
-  alt="Calibre View app icon"
-  class="app-icon"
-/>
-  <h1>Calibre View</h1>
-  <p>
-    Calibre View lets you browse and manage your Calibre ebook library on iPhone and iPad,
-    using cloud storage or local files on your device.
-  </p>
+<header class="top">
+  <nav class="bar" aria-label="Pages">
+    <a class="home" href="index.html">Calibre View</a>
+    <a href="faq.html">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+  <div class="inner hero">
+    <div class="pitch">
+      <img class="icon" src="images/256x256%20bCalibre%20View.png" width="88" height="88" alt="">
+      <h1>Your whole Calibre library, on your iPhone and iPad</h1>
+      <p>Search it, sort it, look around in it, and download a book when you want to read it. Calibre View works with the library you already have, and never changes it.</p>
+      <p><a class="button" href="https://apps.apple.com/app/id6756579355">Get it on the App Store</a></p>
+      <p class="small">Free, with no ads and no tracking. Needs iOS or iPadOS 26.1 or later.</p>
+    </div>
+    <div class="phones">
+      <img class="phone" src="images/2.0/main-list.webp" width="640" height="1391" alt="The list of books in the Sample Library, with columns for title, author and series">
+      <img class="phone" src="images/2.0/author.webp" width="640" height="1391" alt="An author’s page, with the books of Arthur Conan Doyle on wooden shelves">
+    </div>
+  </div>
 </header>
 
-<div class="slideshow">
-  <img id="slide" src="" alt="App screenshot">
-  <div class="caption" id="caption"></div>
-</div>
+<main>
+  <div class="inner band">
+    <h2>It goes where your library is</h2>
+    <p class="lead">Connect a cloud service or a server, or open a folder. You can add more than one library, and each keeps its own columns and sorting.</p>
+    <ul class="places">
+      <li><strong>Calibre on your computer</strong> Through Calibre’s own Content server, with no cloud storage needed</li>
+      <li><strong>Cloud storage</strong> Dropbox, iCloud Drive, Google Drive or OneDrive</li>
+      <li><strong>WebDAV</strong> Nextcloud, ownCloud, Synology and other servers</li>
+      <li><strong>The Files app</strong> A folder on your device or a network drive</li>
+    </ul>
+    <p>Just curious? The app comes with a Sample Library of 62 classics, so you can try everything without an account.</p>
+  </div>
 
-<div class="content">
-  <p>
-    Connect your existing Calibre library and explore your entire collection with fast searching,
-    flexible sorting, and powerful filtering in a native iOS/iPadOS interface.
-  </p>
+  <div class="soft">
+    <div class="inner band">
+      <h2>Take a look</h2>
+      <div class="shots" tabindex="0" role="region" aria-label="Pictures of the app, scroll sideways for more">
+      <figure><img class="phone" src="images/2.0/series.webp" width="640" height="1391" loading="lazy" alt="The Oz series as a pile of books in reading order"><figcaption>A whole series, in reading order</figcaption></figure>
+      <figure><img class="phone" src="images/2.0/book-page.webp" width="640" height="1391" loading="lazy" alt="The page of The Wonderful Wizard of Oz, with its cover, summary and details"><figcaption>Every book has its own page</figcaption></figure>
+      <figure><img class="phone" src="images/2.0/similar-books.webp" width="640" height="1391" loading="lazy" alt="Rows with more books in the Oz series and similar books"><figcaption>More in the series, and similar books you already own</figcaption></figure>
+      <figure><img class="phone" src="images/2.0/search.webp" width="640" height="1391" loading="lazy" alt="A search for Bronte that finds two books by the Brontë sisters"><figcaption>Fast search, no accents needed</figcaption></figure>
+      <figure><img class="phone" src="images/2.0/stats.webp" width="640" height="1391" loading="lazy" alt="Library Stats with counts of books, authors, series and tags"><figcaption>Your library in numbers</figcaption></figure>
+      <figure><img class="phone" src="images/2.0/widgets.webp" width="640" height="1391" loading="lazy" alt="Two Calibre View widgets on a Home Screen"><figcaption>Widgets for your Home Screen</figcaption></figure>
+      <figure><img class="phone" src="images/2.0/dark.webp" width="640" height="1391" loading="lazy" alt="The list of books in a dark theme"><figcaption>Light, dark, and more themes with Extras</figcaption></figure>
+      </div>
+    </div>
+  </div>
 
-  <h2>Key Features</h2>
-  <ul>
-    <li>
-      Connect to Calibre libraries stored in Dropbox, Google Drive, or the Files app.
-      You can also upload just your <code>metadata.db</code> file to browse your library
-      without downloading covers or books.
-    </li>
+  <div class="inner band">
+    <h2>What it does</h2>
+    <div class="groups">
+      <section>
+        <h3>Browse</h3>
+        <ul>
+          <li>Pick your columns, including your own Calibre ones, and put them in any order</li>
+          <li>Sort by any column, or by more than one</li>
+          <li>Slide along the Jump Bar to a letter, date, rating or number</li>
+          <li>Filter by a tag, a genre or anything else with one tap</li>
+          <li>See an author’s books in a bookcase, and a series in order, with the gaps</li>
+          <li>Keep favorites and recently viewed books, synced between your devices</li>
+          <li>Count your books by author, tag, year and more in Library Stats</li>
+          <li>Can’t decide? Tap the die for a random book</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Search</h3>
+        <ul>
+          <li>Search a big library quickly. It’s tested with more than 16,000 books</li>
+          <li>Use AND, OR, NOT, exact phrases, or just one column</li>
+          <li>Search by rating, date, number or ISBN, or paste a fan fiction story’s web address</li>
+          <li>Skip the accents: bronte finds Brontë</li>
+          <li>Save the searches you use a lot. The ones you saved in Calibre are there too</li>
+        </ul>
+      </section>
+      <section>
+        <h3>On a book’s page</h3>
+        <ul>
+          <li>See the cover, summary and details, and download or share any format you have</li>
+          <li>Tap an author, series or tag to see everything that has it. That’s handy for FanFicFare users, with character, ship and trope tags</li>
+          <li>Get More in This Series and Similar Books from your own library, and see why a book was suggested</li>
+          <li>Send a book to your Kindle, or email it to another device</li>
+          <li>Open the book on Goodreads, StoryGraph, Google Books and other sites</li>
+          <li>Swipe to the next book, and see covers full screen</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Make it yours</h3>
+        <ul>
+          <li>Add four Home Screen widgets: Newest Books, Favorites, Quick Filter and Random Pick</li>
+          <li>Choose light or dark mode, and one of four text sizes</li>
+          <li>Put the parts of a book’s page in your own order</li>
+          <li>Turn off most of the features you don’t use</li>
+          <li>Sync your settings between your devices, if you like</li>
+          <li>Read the full guide, with pictures, inside the app</li>
+        </ul>
+      </section>
+    </div>
+  </div>
 
-    <li>
-      Browse very large libraries smoothly — tested with libraries containing over 15,000 books.
-    </li>
+  <div class="soft">
+    <div class="inner band wide">
+      <div>
+        <h2>At home on every screen</h2>
+        <p>There’s room for more columns on iPad, and the layout fits iPhone Duo, open or closed.</p>
+        <p>Your book list stays on your device, so you can browse without internet. You only need a connection for downloads and for covers you haven’t seen yet. Sync with a tap, or let the app look for changes once a day.</p>
+      </div>
+      <img class="screen" src="images/2.0/ipad-author.webp" width="1100" height="1467" loading="lazy" alt="An author’s bookcase on iPad, with similar authors below it">
+      <img class="screen duo" src="images/2.0/duo.webp" width="1200" height="844" loading="lazy" alt="The list of books on an open iPhone Duo">
+    </div>
+  </div>
 
-    <li>
-      Customize which columns appear in the book list, similar to Calibre’s desktop view.
-    </li>
-
-    <li>
-      Sort by any Calibre column, including custom columns.
-    </li>
-
-    <li>
-      Filter books instantly using tags, authors, series, and other metadata fields.
-      Tap a tag or author from detail view to immediately narrow results.
-    </li>
-
-    <li>
-      Covers are downloaded on demand only when viewing book details, saving bandwidth and space.
-    </li>
-
-    <li>
-      Fast, full-library search with quick results.
-    </li>
-
-    <li>
-      View detailed book information and customize what appears on the book details screen.
-    </li>
-
-    <li>
-      Download books locally and share or open them in other  apps in any format
-      available in your Calibre library.
-    </li>
-
-    <li>
-      Support for multiple libraries with quick switching between them, even across
-      different cloud services.
-    </li>
-
-    <li>
-      Optimized layouts for iPhone and iPad, including optional horizontal scrolling
-      for wide tables.
-    </li>
-
-    <li>
-      Works fully offline once a library is downloaded (covers and books require connectivity).
-    </li>
-
-    <li>
-      Includes both light mode and dark mode.
-    </li>
-  </ul>
-</div>
+  <div class="inner band extras">
+    <div>
+      <h2>Free, with optional extras</h2>
+      <p>Everything that helps you find and manage your books is free. There’s no subscription.</p>
+      <p><strong>Extras</strong> is a single, optional purchase, $4.99 in the US. It has eight more color themes, a theme you make from two colors, and 20 more app icons. You can try them all in the app before you buy.</p>
+      <p>There’s also a tip jar, if you’d like to support the app.</p>
+      <h2>Not a reading app</h2>
+      <p>Calibre View finds your books and gets them to you. Read them in the app you like, such as Books or Kindle. To change a title, tag or cover, use Calibre on your computer, then sync.</p>
+      <p><a href="faq.html">More questions and answers</a></p>
+    </div>
+    <img class="phone" src="images/2.0/extras.webp" width="640" height="1391" loading="lazy" alt="The Extras page, with a preview of the Forest theme">
+  </div>
+</main>
 
 <footer>
-  <p>
-    Contact: <a href="mailto:calibreviewapp@gmail.com">calibreviewapp@gmail.com</a> •
-    <a href="privacy.html">Privacy Policy</a> •
-    <a href="terms.html">Terms</a> •
-    <a href="faq.html">FAQ</a>
-  </p>
+  <p>Questions, problems or ideas? Email <a href="mailto:calibreviewapp@gmail.com">calibreviewapp@gmail.com</a>.</p>
+  <p>Calibre View is an independent app. It isn’t affiliated with or endorsed by Calibre or its developers.</p>
 </footer>
-<script>
-  const slides = [
-    { src: "images/5DF49FD1-5924-4ABA-9E24-FBEA29BE3E51.png", caption: "Library view (dark mode)" },
-    { src: "images/4EB30D48-B18B-4C87-B369-C46787B81539.png", caption: "Library view (light mode)" },
-    { src: "images/5F758DED-D4CA-4CBD-B227-934B19DAC72A.png", caption: "Book details and formats" },
-    { src: "images/5C606F60-3C62-43B5-AB96-C151593B3315.png", caption: "Column customization" },
-    { src: "images/881A1F21-8055-43E2-83D9-D88209518899.png", caption: "Column width option (compact)" },
-    { src: "images/5E6741ED-28B9-48AB-BA65-3255ADA3EE3C.png", caption: "Library list (light mode)" }
-  ];
-
-  let index = 0;
-  const img = document.getElementById("slide");
-  const caption = document.getElementById("caption");
-
-  function showSlide(i) {
-    img.src = slides[i].src;
-    caption.textContent = slides[i].caption;
-  }
-
-  // Initial slide
-  showSlide(index);
-
-  setInterval(() => {
-    index = (index + 1) % slides.length;
-    showSlide(index);
-  }, 4000);
-</script>
 
 </body>
 </html>

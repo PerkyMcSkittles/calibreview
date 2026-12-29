@@ -1,281 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Calibre View — FAQ</title>
-
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background: #f4f5f7;
-      color: #1c1c1e;
-    }
-
-    header {
-      padding: 2.5rem 1.5rem 1.5rem;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 2.2rem;
-      margin: 0 0 0.5rem;
-    }
-
-    header p {
-      max-width: 760px;
-      margin: 0 auto;
-      font-size: 1.05rem;
-      color: #555;
-      line-height: 1.6;
-    }
-
-    .content {
-      max-width: 900px;
-      margin: 1.5rem auto 3rem;
-      padding: 0 1.5rem;
-    }
-
-    .card {
-      background: #fff;
-      border-radius: 14px;
-      box-shadow: 0 10px 26px rgba(0,0,0,0.08);
-      padding: 1.25rem;
-      margin: 1rem 0;
-    }
-
-    details + details {
-      margin-top: 0.75rem;
-    }
-
-    summary {
-      cursor: pointer;
-      font-weight: 650;
-      font-size: 1.05rem;
-      list-style: none;
-      outline: none;
-    }
-
-    summary::-webkit-details-marker {
-      display: none;
-    }
-
-    summary:after {
-      content: "▾";
-      float: right;
-      color: #666;
-    }
-
-    details[open] summary:after {
-      content: "▴";
-    }
-
-    .answer {
-      margin-top: 0.75rem;
-      color: #444;
-      line-height: 1.7;
-    }
-
-    .answer code {
-      background: #f1f2f4;
-      padding: 0.15rem 0.35rem;
-      border-radius: 6px;
-      font-size: 0.95em;
-    }
-
-    .links {
-      margin-top: 1.25rem;
-      text-align: center;
-      color: #777;
-    }
-
-    .links a {
-      color: inherit;
-      text-decoration: none;
-      margin: 0 0.5rem;
-    }
-
-    footer {
-      margin: 2.25rem 0 2rem;
-      text-align: center;
-      color: #777;
-      font-size: 0.9rem;
-    }
-
-    footer a {
-      color: inherit;
-      text-decoration: none;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calibre View: FAQ</title>
+  <meta name="description" content="Answers to common questions about Calibre View: setting up, syncing, downloads, privacy and Extras.">
+  <link rel="icon" href="images/256x256%20bCalibre%20View.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-  <h1>FAQ</h1>
-  <p>
-    Quick answers to common questions about Calibre View — setup, privacy, limitations, and how it works.
-  </p>
+<header class="top">
+  <nav class="bar" aria-label="Pages">
+    <a class="home" href="index.html">Calibre View</a>
+    <a href="faq.html" aria-current="page">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+  <div class="inner title">
+    <h1>Questions and answers</h1>
+    <p>The app also has a full guide with pictures, in Settings &gt; Help.</p>
+  </div>
 </header>
 
-<div class="content">
+<main class="text">
+<h2>The basics</h2>
+<details>
+  <summary>What is Calibre View?</summary>
+  <div><p>An iPhone and iPad app for browsing your Calibre library. You can search it, sort it, look at each book, and download books to read in another app.</p><p>It isn’t a reading app, and it can’t edit your library.</p></div>
+</details>
+<details>
+  <summary>Does it change my library?</summary>
+  <div><p>No. It only reads. To fix a title, a tag or a cover, do it in Calibre on your computer, then sync in the app.</p></div>
+</details>
+<details>
+  <summary>Can I try it without a library?</summary>
+  <div><p>Yes. The Sample Library has 62 classics and comes with the app. Tap <strong>Open the Sample Library</strong> on the last welcome screen, or <strong>Try the Sample Library</strong> in Settings &gt; Library &gt; Add a Library.</p></div>
+</details>
+<details>
+  <summary>What do I need?</summary>
+  <div><p>An iPhone or iPad with iOS or iPadOS 26.1 or later, and a library made with Calibre on a computer.</p></div>
+</details>
+<details>
+  <summary>Is it made by the people behind Calibre?</summary>
+  <div><p>No. Calibre View is an independent app. It isn’t affiliated with or endorsed by Calibre or its developers.</p></div>
+</details>
 
-  <div class="card">
-    <details open>
-      <summary>What is Calibre View?</summary>
-      <div class="answer">
-        Calibre View is an iPhone and iPad app for browsing and managing your Calibre ebook library using
-        cloud storage (Dropbox or Google Drive) or files from the Files app.
-      </div>
-    </details>
+<h2>Your library</h2>
+<details>
+  <summary>Where can my library be?</summary>
+  <div><p>In Dropbox, iCloud Drive, Google Drive or OneDrive, on a WebDAV server (like Nextcloud, ownCloud or Synology), in the Files app, or on your computer with Calibre’s Content server.</p><p>When you add it, pick the folder that has the file <code>metadata.db</code> directly in it. It’s often called “Calibre Library”.</p></div>
+</details>
+<details>
+  <summary>Do I have to keep my computer on?</summary>
+  <div><p>Not if your library is in the cloud or in the Files app. With Calibre’s Content server, you can browse while the computer is off, but syncing, downloads and new covers need the server running.</p></div>
+</details>
+<details>
+  <summary>How do I connect to a Calibre server?</summary>
+  <div><p>In Calibre on your computer, click <strong>Connect/share</strong>, then <strong>Start Content server</strong>. In the app, go to Settings &gt; Library &gt; Add a Library and tap the Calibre server. Pick your server under <strong>Found on Your Network</strong>, or type its address.</p></div>
+</details>
+<details>
+  <summary>Should I keep my library in Google Drive?</summary>
+  <div><p>Calibre’s own guide warns against it, because books and changes can get lost. Calibre View only reads your library, so it can’t cause that, but another place is safer.</p><p>Google also plans to change how apps can reach files there, so Calibre View may not be able to support Google Drive in the future.</p></div>
+</details>
+<details>
+  <summary>Can I use only metadata.db, without the books?</summary>
+  <div><p>Yes. You can browse and search everything, but there are no covers or downloads.</p></div>
+</details>
+<details>
+  <summary>How do I see new books?</summary>
+  <div><p>Tap the button with two round arrows on the main list. Or turn on <strong>Sync Automatically</strong> in Settings &gt; Library, and the app looks for changes the first time you open it each day.</p><p>If your library is in the cloud, let your computer finish uploading first.</p></div>
+</details>
+<details>
+  <summary>Is there a limit to how big my library can be?</summary>
+  <div><p>There’s no set limit. The app is tested with more than 16,000 books. A very big library can take a few seconds to open.</p></div>
+</details>
+<details>
+  <summary>Does it work without internet?</summary>
+  <div><p>Yes, once your library is on your device. Downloads and covers you haven’t seen yet need a connection.</p></div>
+</details>
 
-    <details>
-      <summary>Do I need to run Calibre on a server or keep my computer on?</summary>
-      <div class="answer">
-        No. Calibre View reads your library database file (<code>metadata.db</code>) directly from storage.
-        There is no server component.
-      </div>
-    </details>
+<h2>Books</h2>
+<details>
+  <summary>Which formats can I download?</summary>
+  <div><p>Any format you have in Calibre, such as EPUB, AZW3 or PDF. Choose where the file goes: Books, Kindle, Files or any other app that can open it.</p></div>
+</details>
+<details>
+  <summary>How do I send a book to my Kindle?</summary>
+  <div><p>If you have the Kindle app on the same device, tap EPUB under <strong>Download</strong> and choose Kindle.</p><p>To email books instead, turn on Send to Kindle in Settings &gt; Book Page. That page has the steps. Amazon doesn’t take MOBI or AZW3 by email, so have an EPUB in Calibre.</p></div>
+</details>
+<details>
+  <summary>Why don’t I see covers in the main list?</summary>
+  <div><p>Covers load when you open a book, not while you scroll the list. That saves data and space, and it goes easy on your cloud service.</p></div>
+</details>
+<details>
+  <summary>How does it pick Similar Books?</summary>
+  <div><p>It compares the authors, tags and your own columns of the books in your library, on your device. Touch and hold a suggestion and choose <strong>Why This Book?</strong> to see the reason. If they look off, pick another main column in Settings &gt; Book Page &gt; Similar Books.</p></div>
+</details>
 
-    <details>
-      <summary>How do I set up my Calibre library for Calibre View?</summary>
-      <div class="answer">
-        Place your Calibre library folder somewhere Calibre View can access it (Dropbox, Google Drive, or Files),
-        then connect that library in the app. Calibre View uses the Calibre database
-        (<code>metadata.db</code>) to display your books and metadata.
-      </div>
-    </details>
+<h2>Cost and privacy</h2>
+<details>
+  <summary>Is it really free?</summary>
+  <div><p>Yes. Everything that helps you find and manage your books is free, with no ads and no subscription.</p></div>
+</details>
+<details>
+  <summary>What is Extras?</summary>
+  <div><p>A single, optional purchase, $4.99 in the US: eight more color themes, a theme you make from two colors, and 20 more app icons. You can try them before you buy, in Settings &gt; Extras.</p><p>It’s one payment for your iPhone and iPad. On another device, tap <strong>Restore Purchases</strong> there. If you left a tip before version 2.0, Extras is yours free. Tips from now on don’t include it.</p></div>
+</details>
+<details>
+  <summary>What data does it collect?</summary>
+  <div><p>None. There’s no Calibre View server, no analytics and no tracking. Favorites, searches and recently viewed books sync through your own iCloud, and you can turn that off. The <a href="privacy.html">Privacy Policy</a> has the details.</p></div>
+</details>
 
-    <details>
-      <summary>Can I browse my library with only metadata.db?</summary>
-      <div class="answer">
-        Yes. If you upload only <code>metadata.db</code>, you can browse and search all metadata,
-        but covers and book downloads won’t be available.
-      </div>
-    </details>
-
-    <details>
-      <summary>Does Calibre View upload, edit, or delete my files?</summary>
-      <div class="answer">
-        No. Calibre View is read-only. It never modifies, uploads, or deletes your files.
-      </div>
-    </details>
-
-    <details>
-      <summary>Does Calibre View download every cover?</summary>
-      <div class="answer">
-        No. Covers download only when you open a book’s detail view. This saves bandwidth and storage.
-      </div>
-    </details>
-
-    <details>
-      <summary>Does Calibre View work offline?</summary>
-      <div class="answer">
-        Yes, once a library is downloaded you can browse it offline.
-        Downloading covers or book files requires connectivity.
-      </div>
-    </details>
-
-    <details>
-      <summary>What formats does Calibre View support?</summary>
-      <div class="answer">
-        Calibre View supports whatever formats exist in your Calibre library
-        (EPUB, AZW3, PDF, TXT, and others) and lets you open or share them with other apps.
-      </div>
-    </details>
-
-    <details>
-      <summary>Is Calibre View affiliated with Calibre?</summary>
-      <div class="answer">
-        No. Calibre View is an independent app and is not affiliated with or endorsed by the Calibre project.
-      </div>
-    </details>
-
-    <details>
-      <summary>What data does Calibre View collect?</summary>
-      <div class="answer">
-        Calibre View does not sell or share your data. Please see the Privacy Policy for details.
-      </div>
-    </details>
-
-    <details>
-      <summary>How do I report a bug or request a feature?</summary>
-      <div class="answer">
-        Email <a href="mailto:calibreviewapp@gmail.com">calibreviewapp@gmail.com</a> with your device model,
-        iOS/iPadOS version, what you were doing, and (if possible) logs from the app’s settings menu.
-      </div>
-    </details>
-  </div>
-
-  <div class="card">
-    <details open>
-      <summary>Known limitations & current behavior</summary>
-      <div class="answer">
-        <ul>
-          <li>
-            <strong>Google Drive access may be limited during verification.</strong>
-            Until Google completes OAuth verification, Drive access may be unavailable for some users.
-            Dropbox and Files continue to work normally.
-          </li>
-
-          <li>
-            <strong>Initial load time depends on library size.</strong>
-            Very large libraries (10,000–15,000+ books) may take 10–30 seconds to open the first time
-            or when switching libraries.
-          </li>
-
-          <li>
-            <strong>Offline browsing is metadata-only if content isn’t cached.</strong>
-            You can browse cached metadata offline, but covers and book downloads require connectivity
-            if they haven’t been downloaded before.
-          </li>
-
-          <li>
-            <strong>Covers are not prefetched.</strong>
-            Covers download only when viewing a book’s detail screen.
-          </li>
-
-          <li>
-            <strong>Results screens are separate views.</strong>
-            Sorting and layout are consistent, but some UI behaviors may feel slightly different
-            from the main library list.
-          </li>
-
-          <li>
-            <strong>Sharing behavior depends on file type and installed apps.</strong>
-            Some formats or apps may handle files differently, and iOS may log harmless warnings
-            even when sharing succeeds.
-          </li>
-
-          <li>
-            <strong>Cloud providers may temporarily throttle heavy activity.</strong>
-            Normal use is fine, but rapidly downloading many files or switching folders repeatedly
-            could trigger short-lived rate limits.
-          </li>
-
-          <li>
-            <strong>No accounts or server sync.</strong>
-            Calibre View is fully client-side. There is no cross-device sync beyond what your
-            cloud storage already provides.
-          </li>
-        </ul>
-      </div>
-    </details>
-  </div>
-
-  <div class="links">
-    <a href="index.html">Home</a> •
-    <a href="privacy.html">Privacy Policy</a>
-  </div>
-
-</div>
+<h2>Help</h2>
+<details>
+  <summary>My library won’t open or sync</summary>
+  <div><p>Check that you picked the folder with <code>metadata.db</code> directly in it. If your computer may still be uploading, wait until it’s done and sync again. If a sync fails, the app keeps the copy it already had.</p><p>With a Calibre server, check that the computer is on, the server is started, and your device is on the same network.</p></div>
+</details>
+<details>
+  <summary>How do I report a problem or suggest something?</summary>
+  <div><p>For a problem, go to Settings &gt; Help &gt; Report a Problem and tap <strong>Email Logs</strong>. For an idea, go to Settings &gt; About &gt; Request a Feature.</p><p>Or write to <a href="mailto:calibreviewapp@gmail.com">calibreviewapp@gmail.com</a>. It helps to know your device and what you were doing.</p></div>
+</details>
+</main>
 
 <footer>
-  <p>
-    Contact: <a href="mailto:calibreviewapp@gmail.com">calibreviewapp@gmail.com</a>
-  </p>
+  <p>Questions, problems or ideas? Email <a href="mailto:calibreviewapp@gmail.com">calibreviewapp@gmail.com</a>.</p>
+  <p>Calibre View is an independent app. It isn’t affiliated with or endorsed by Calibre or its developers.</p>
 </footer>
 
 </body>
