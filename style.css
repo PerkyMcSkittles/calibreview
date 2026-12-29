@@ -100,3 +100,32 @@ details p { margin: 0 0 10px; }
 
 /* The line at the top of every page until 2.0 is out */
 .soon { margin: 0; padding: 8px 24px; background: #ffd98a; color: #2b2107; text-align: center; font-weight: 600; font-size: 15px; }
+
+/* Guide, made by tools/make-guide.py */
+.guide { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 56px; padding-block: 34px 60px; align-items: start; }
+.guide main { max-width: 700px; }
+.guide main > h2 { font-size: 30px; margin: 64px 0 0; padding-bottom: 10px; border-bottom: 3px solid var(--blue); }
+.guide main > h2:first-child { margin-top: 0; }
+.guide section { scroll-margin-top: 16px; padding-top: 26px; }
+.guide section:target { box-shadow: -14px 0 0 var(--bg), -18px 0 0 #ffb84d; }
+.guide section h2, .guide section h3 { font-size: 23px; margin: 0 0 10px; }
+.guide .mark { color: var(--quiet); text-decoration: none; font-weight: 400; padding: 0 6px; }
+.guide section img { display: block; width: 360px; border: 1px solid var(--line); border-radius: 14px; margin: 20px 0; }
+.guide ul, .guide ol { padding-left: 1.3em; }
+.guide li { margin-bottom: 6px; }
+.guide table { border-collapse: collapse; width: 100%; margin: 18px 0; }
+.guide th, .guide td { text-align: left; vertical-align: top; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); }
+.topics { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; border: 0; font-size: 15px; padding-block: 6px 24px; }
+.topics summary { display: none; }
+.topics h2 { font-size: 15px; margin: 18px 0 4px; letter-spacing: 0; }
+.topics nav h2:first-child { margin-top: 0; }
+.topics ul { list-style: none; padding: 0; margin: 0; }
+.topics li { margin: 0; }
+.topics a { display: block; padding: 4px 0; text-decoration: none; }
+.topics a:hover { text-decoration: underline; }
+@media (max-width: 860px) {
+  .guide { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 14px; }
+  .topics { position: static; max-height: none; padding: 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+  .topics summary { display: list-item; }
+  .topics a { padding: 9px 0; }
+}

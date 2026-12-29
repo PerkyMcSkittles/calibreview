@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calibre View: When something goes wrong</title>
+  <meta name="description" content="What to do when a Calibre library won’t open or sync, or when covers, downloads, searches or widgets don’t work in Calibre View.">
+  <link rel="icon" href="images/256x256%20bCalibre%20View.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <p class="soon">Version 2.0 is coming soon to the App Store.</p>
+  <nav class="bar" aria-label="Pages">
+    <a class="home" href="index.html">Calibre View</a>
+    <a href="guide.html" aria-current="page">Guide</a>
+    <a href="faq.html">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+  <div class="inner title">
+    <h1>When something goes wrong</h1>
+    <p>For version 2.0. Everything else is in the <a href="guide.html">guide</a>.</p>
+  </div>
+</header>
+
+<!-- Made by tools/make-guide.py from the guide in the app. Don't edit it here. -->
+<div class="inner guide">
+<details class="topics" open>
+<summary>Topics</summary>
+<nav aria-label="Topics">
+<ul><li><a href="#my-library-wont-open-or-sync">My library won’t open or sync</a></li><li><a href="#a-new-book-isnt-there">A new book isn’t there</a></li><li><a href="#a-cover-or-download-doesnt-work">A cover or download doesn’t work</a></li><li><a href="#my-search-finds-nothing">My search finds nothing</a></li><li><a href="#similar-books-or-similar-authors-look-wrong">Similar Books or Similar Authors look wrong</a></li><li><a href="#a-button-is-missing">A button is missing</a></li><li><a href="#a-widget-is-empty">A widget is empty</a></li><li><a href="#free-up-space">Free up space</a></li><li><a href="#get-help-or-suggest-something">Get help or suggest something</a></li></ul>
+</nav>
+</details>
+<main>
+<section id="my-library-wont-open-or-sync">
+<h2>My library won’t open or sync <a class="mark" href="#my-library-wont-open-or-sync" aria-label="Link to My library won’t open or sync">#</a></h2>
+<ul>
+<li><strong>The app can’t find metadata.db.</strong> Choose the folder that has metadata.db directly in it, usually called “Calibre Library”. Remove the library in the app and add the right folder.</li>
+<li><strong>The library is in iCloud Drive or another cloud app.</strong> Open the folder in the Files app once so it downloads, then sync again.</li>
+<li><strong>The library file is damaged or incomplete.</strong> Your computer may still be uploading it. Wait until it’s done, then sync again. The app keeps the copy it already had.</li>
+<li><strong>The file isn’t a Calibre library.</strong> The app may have received a sign-in or error page instead. Open your cloud service or server in a browser to see if it asks for something, then sync again.</li>
+<li><strong>OneDrive asks you to sign in.</strong> Microsoft ends a sign-in after a long time. Go to <strong>Settings &gt; Library</strong> and tap <strong>Sign In to OneDrive Again</strong>. Your library and settings are kept.</li>
+<li><strong>The Calibre server doesn’t answer.</strong> The app stops trying after about 10 seconds and shows the books it already had. Check that the computer is on, the server is started in Calibre, and your device is on the same network. If the address changed, tap the <strong>i</strong> next to the library in <strong>Settings &gt; Library</strong>.</li>
+</ul>
+</section>
+<section id="a-new-book-isnt-there">
+<h2>A new book isn’t there <a class="mark" href="#a-new-book-isnt-there" aria-label="Link to A new book isn’t there">#</a></h2>
+<p><a href="guide.html#sync-to-see-new-books">Sync</a> first. If it’s still missing, check that your computer finished uploading the library to your cloud service. Then look for an active <a href="guide.html#filter-with-one-tap">filter</a>: a bar over the list, or a filled heart at the top.</p>
+</section>
+<section id="a-cover-or-download-doesnt-work">
+<h2>A cover or download doesn’t work <a class="mark" href="#a-cover-or-download-doesnt-work" aria-label="Link to A cover or download doesn’t work">#</a></h2>
+<p>Both need a connection to the place where your library is. For a Calibre server, that means the server is running.</p>
+<p>If no new covers show at all, check that <strong>Download Covers</strong> is on in <strong>Settings &gt; Storage</strong>.</p>
+<p>If a download can’t find the file, sync and try again. The book may have been moved or renamed in Calibre.</p>
+</section>
+<section id="my-search-finds-nothing">
+<h2>My search finds nothing <a class="mark" href="#my-search-finds-nothing" aria-label="Link to My search finds nothing">#</a></h2>
+<ul>
+<li>Look for an orange line over the list. It says what’s wrong with the search.</li>
+<li>The word before the colon has to be the column’s exact name. <strong>Search Tips</strong> lists them.</li>
+<li><code>rating:</code> searches Calibre’s own ratings. If you use a rating column of your own, use its name, like <code>#myrating:&gt;=4</code>.</li>
+</ul>
+</section>
+<section id="similar-books-or-similar-authors-look-wrong">
+<h2>Similar Books or Similar Authors look wrong <a class="mark" href="#similar-books-or-similar-authors-look-wrong" aria-label="Link to Similar Books or Similar Authors look wrong">#</a></h2>
+<p>They go by what’s in your Calibre library, so start with the reason. Touch and hold a suggestion and choose <strong>Why This Book?</strong> or <strong>Why This Author?</strong>.</p>
+<ul>
+<li><strong>They’re off topic:</strong> pick another main column, like genre, in <strong>Settings &gt; Book Page &gt; Similar Books</strong>. Choose <strong>Only show matches</strong> to leave out everything else.</li>
+<li><strong>The row is short or isn’t there:</strong> the book may have few tags or no genre in Calibre. With <strong>Only show matches</strong> on, try <strong>Prefer matches</strong>.</li>
+<li><strong>Your genre column isn’t in the menu:</strong> sync first if it’s new. The column has to hold text or choices, not only numbers or dates.</li>
+<li><strong>Only the authors are off:</strong> they can have <a href="guide.html#similar-authors">a column of their own</a>.</li>
+</ul>
+</section>
+<section id="a-button-is-missing">
+<h2>A button is missing <a class="mark" href="#a-button-is-missing" aria-label="Link to A button is missing">#</a></h2>
+<p>Some buttons only show when they have something to do. For example, the clock (<a href="guide.html#books-you-opened-recently">recent books</a>) appears after you open your first book. If a button never shows, check that it’s on in <strong>Settings &gt; Lists and Search</strong> or <strong>Settings &gt; Book Page</strong>.</p>
+</section>
+<section id="a-widget-is-empty">
+<h2>A widget is empty <a class="mark" href="#a-widget-is-empty" aria-label="Link to A widget is empty">#</a></h2>
+<ul>
+<li><strong>No books or no covers:</strong> open the app for a moment. That’s when it saves the books and covers for your <a href="guide.html#how-widgets-get-their-books">widgets</a>.</li>
+<li><strong>The Quick Filter widget:</strong> it stays empty until you choose something. Touch and hold it, tap <strong>Edit Widget</strong> and pick something under <strong>Show Books From</strong>.</li>
+<li><strong>The Favorites widget:</strong> give a book a <a href="guide.html#favorites">heart</a> first.</li>
+</ul>
+</section>
+<section id="free-up-space">
+<h2>Free up space <a class="mark" href="#free-up-space" aria-label="Link to Free up space">#</a></h2>
+<p>The app keeps covers you’ve seen, up to 100 MB unless you change it. Go to <strong>Settings &gt; Storage</strong> to see what takes up the room, lower the <strong>Cache limit</strong> or tap <strong>Clear Cover Cache</strong>. Covers load again when you need them.</p>
+</section>
+<section id="get-help-or-suggest-something">
+<h2>Get help or suggest something <a class="mark" href="#get-help-or-suggest-something" aria-label="Link to Get help or suggest something">#</a></h2>
+<ul>
+<li><strong>Settings &gt; Help &gt; Report a Problem:</strong> tap <strong>Email Logs</strong>, and describe what happened. The logs show what the app did just before.</li>
+<li><strong>Settings &gt; About &gt; Request a Feature:</strong> opens an email for your idea.</li>
+<li><strong>Settings &gt; About &gt; What’s New:</strong> lists what changed in each version. Highlights of 2.0 shows the short tour again.</li>
+<li><strong>Settings &gt; About &gt; Show Welcome Screens:</strong> shows the first screens again.</li>
+</ul>
+<p>Both emails go to calibreviewapp@gmail.com.</p>
+</section>
+</main>
+</div>
+<script>
+  // On a phone, the list of topics starts closed, and closes when you pick one.
+  const topics = document.querySelector('.topics'), small = matchMedia('(max-width: 860px)');
+  const fit = () => { topics.open = !small.matches; };
+  fit();
+  small.addEventListener('change', fit);
+  topics.addEventListener('click', e => { if (e.target.closest('a')) fit(); });
+</script>
+
+<footer>
+  <p>Questions, problems or ideas? Email <a href="mailto:calibreviewapp@gmail.com">calibreviewapp@gmail.com</a>.</p>
+  <p>Calibre View is an independent app. It isn’t affiliated with or endorsed by Calibre or its developers.</p>
+</footer>
+
+</body>
+</html>
